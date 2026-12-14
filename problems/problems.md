@@ -71,27 +71,27 @@ To report erratas, typos... please mail either [alvabre@unizar.es](mailto:alvabr
 
 	e) None of the above
 
-2. In OpenCL, Local Memory is shared between:
+2. In CUDA, Shared Memory is shared between:
 
-	a) All the workitems of a global work domain
+    a) All the threads of a grid
 
-	b) Workitems in the same kernel launch
+    b) Threads in the same kernel launch
 
-	c) Local Memory is an abstraction not present in OpenCL
+    c) Shared Memory is an abstraction not present in CUDA
 
-	d) Workitems in the same workgroup
+    d) Threads in the same thread block
 
-	e) None of the previous ones
+    e) None of the previous ones
 
-3. In OpenCL, workitems that access global shared variable must explicitly assure memory order in order to avoid race conditions
+3. In CUDA, threads that access a global shared variable must explicitly ensure memory ordering in order to avoid race conditions
 
-	a) Always
+    a) Always
 
-	b) Just in case they do not belong to the same workgroup
+    b) Only if they do not belong to the same thread block
 
-	c) Just in case they do belong to the same workgroup
+    c) Only if they do belong to the same thread block
 
-	d) Never
+    d) Never
 
 # Exercises
 
